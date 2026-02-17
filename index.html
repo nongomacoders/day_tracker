@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <title>Day Tracker</title>
+</head>
+<body>
+  <div class="container">
+    <div id="activities" class="tab-content active"></div>
+    
+    <div id="edit" class="tab-content">
+      <div class="add-activity">
+        <input type="text" id="activityName" placeholder="Activity name">
+        <div class="duration-row">
+          <input type="number" id="activityDuration" placeholder="Target minutes" min="0">
+          <button id="addBtn">Add</button>
+        </div>
+      </div>
+      <div id="editList" class="edit-list"></div>
+    </div>
+    
+    <div id="stats" class="tab-content">
+      <div class="stats-section">
+        <h2>Today</h2>
+        <div id="statsToday"></div>
+      </div>
+      <div class="stats-section">
+        <h2>This Week</h2>
+        <div id="statsWeek"></div>
+      </div>
+    </div>
+  </div>
+  
+  <nav class="bottom-tabs">
+    <button class="tab active" data-tab="activities">
+      <span class="tab-icon">◉</span>
+      <span class="tab-label">Activities</span>
+    </button>
+    <button class="tab" data-tab="edit">
+      <span class="tab-icon">+</span>
+      <span class="tab-label">Edit</span>
+    </button>
+    <button class="tab" data-tab="stats">
+      <span class="tab-icon">≡</span>
+      <span class="tab-label">Stats</span>
+    </button>
+  </nav>
+  
+  <script src="app.js"></script>
+</body>
+</html>
